@@ -42,85 +42,77 @@
         "version": "0.0.537"
     },
     "rust-clippy-aarch64-apple-darwin": {
-        "rustc-release-date": "2026-07-16",
-        "rustc-version": "1.97.1",
-        "sha256": "1pp22jgmcgzl7vyx5qd2lbxx33cjp1zam6p58jxdba8nkij28n95",
+        "rustc-release-date": "2026-10-15",
+        "rustc-version": "1.99.1",
+        "sha256": "0lr3z4k7gzx7adck6m68024riy01nbwlgf20j86f991dy2qa7541",
         "type": "tarball",
-        "url": "https://static.rust-lang.org/dist/2026-07-16/clippy-1.97.1-aarch64-apple-darwin.tar.gz",
+        "url": "https://static.rust-lang.org/dist/2026-10-15/clippy-1.99.1-aarch64-apple-darwin.tar.gz",
         "url_template": "https://static.rust-lang.org/dist/<rustc-release-date>/clippy-<rustc-version>-aarch64-apple-darwin.tar.gz"
     },
-    "rust-clippy-x86_64-apple-darwin": {
-        "rustc-release-date": "2026-07-16",
-        "rustc-version": "1.97.1",
-        "sha256": "11spxf2jpgvrbgbbmnszs4wmw2pgamyhkgh90f6flrmg34f5p23q",
-        "type": "tarball",
-        "url": "https://static.rust-lang.org/dist/2026-07-16/clippy-1.97.1-x86_64-apple-darwin.tar.gz",
-        "url_template": "https://static.rust-lang.org/dist/<rustc-release-date>/clippy-<rustc-version>-x86_64-apple-darwin.tar.gz"
-    },
     "rust-src": {
-        "rustc-release-date": "2026-07-16",
-        "rustc-version": "1.97.1",
-        "sha256": "1jzqq6kag437xl9pv9g7c2kknzhy68bqvfxnp4q5q74y4lmvms7m",
+        "rustc-release-date": "2026-10-15",
+        "rustc-version": "1.99.1",
+        "sha256": "1pbqzyi9s96x82qnhv6q472s1d0gfqd1yiz8wv4fc6mc3mkjm8fz",
         "type": "tarball",
-        "url": "https://static.rust-lang.org/dist/2026-07-16/rust-src-1.97.1.tar.gz",
+        "url": "https://static.rust-lang.org/dist/2026-10-15/rust-src-1.99.1.tar.gz",
         "url_template": "https://static.rust-lang.org/dist/<rustc-release-date>/rust-src-<rustc-version>.tar.gz"
     },
-    "rust-std-riscv32imac-unknown-none-elf": {
-        "rustc-release-date": "2026-07-16",
-        "rustc-version": "1.97.1",
-        "sha256": "1lgfwzm94b57rfpfc7csvhnndx687l26jpzbrldwbk9ihx63q048",
+    "rust-std-aarch64-unknown-linux-musl": {
+        "rustc-release-date": "2026-10-15",
+        "rustc-version": "1.99.1",
+        "sha256": "10mghqnvy6ha1rxq5s89qhd6fhj4ld0dja2yrmjj5pjwzmfb8z6n",
         "type": "tarball",
-        "url": "https://static.rust-lang.org/dist/2026-07-16/rust-std-1.97.1-riscv32imac-unknown-none-elf.tar.gz",
+        "url": "https://static.rust-lang.org/dist/2026-10-15/rust-std-1.99.1-aarch64-unknown-linux-musl.tar.gz",
+        "url_template": "https://static.rust-lang.org/dist/<rustc-release-date>/rust-std-<rustc-version>-aarch64-unknown-linux-musl.tar.gz"
+    },
+    "rust-std-riscv32imac-unknown-none-elf": {
+        "rustc-release-date": "2026-10-15",
+        "rustc-version": "1.99.1",
+        "sha256": "0aahd38f53hmnl6lhmal4q9azvfqh8gck65nbbdhxfcpn2gwjk49",
+        "type": "tarball",
+        "url": "https://static.rust-lang.org/dist/2026-10-15/rust-std-1.99.1-riscv32imac-unknown-none-elf.tar.gz",
         "url_template": "https://static.rust-lang.org/dist/<rustc-release-date>/rust-std-<rustc-version>-riscv32imac-unknown-none-elf.tar.gz"
     },
     "rust-std-riscv32imc-unknown-none-elf": {
-        "rustc-release-date": "2026-07-16",
-        "rustc-version": "1.97.1",
-        "sha256": "1rgj41rdl1cv0v6p6912nwdvy31z0ghmms6xdl9yq9qb6vy22bq2",
+        "rustc-release-date": "2026-10-15",
+        "rustc-version": "1.99.1",
+        "sha256": "0idcamcqkkq8yq74av7lrhsl5xqdish6ygpwxkbs6nixn2idvm2b",
         "type": "tarball",
-        "url": "https://static.rust-lang.org/dist/2026-07-16/rust-std-1.97.1-riscv32imc-unknown-none-elf.tar.gz",
+        "url": "https://static.rust-lang.org/dist/2026-10-15/rust-std-1.99.1-riscv32imc-unknown-none-elf.tar.gz",
         "url_template": "https://static.rust-lang.org/dist/<rustc-release-date>/rust-std-<rustc-version>-riscv32imc-unknown-none-elf.tar.gz"
     },
     "rust-std-thumbv6m-none-eabi": {
-        "rustc-release-date": "2026-07-16",
-        "rustc-version": "1.97.1",
-        "sha256": "01yk88mccvakw3kh1mn99mwl15lbdiwdaipkvsm7f813l5jwf5dl",
+        "rustc-release-date": "2026-10-15",
+        "rustc-version": "1.99.1",
+        "sha256": "1f57dqzgb4dirdhb9jx6knaf6jqkx544xl0ql0kzxi6d5ivr0f24",
         "type": "tarball",
-        "url": "https://static.rust-lang.org/dist/2026-07-16/rust-std-1.97.1-thumbv6m-none-eabi.tar.gz",
+        "url": "https://static.rust-lang.org/dist/2026-10-15/rust-std-1.99.1-thumbv6m-none-eabi.tar.gz",
         "url_template": "https://static.rust-lang.org/dist/<rustc-release-date>/rust-std-<rustc-version>-thumbv6m-none-eabi.tar.gz"
     },
     "rust-std-thumbv7em-none-eabihf": {
-        "rustc-release-date": "2026-07-16",
-        "rustc-version": "1.97.1",
-        "sha256": "04b50lff4pvjvw37y9hddgrv8apzy0lsqaa8mqvxiqibp84w2sim",
+        "rustc-release-date": "2026-10-15",
+        "rustc-version": "1.99.1",
+        "sha256": "0s4nhr539xzylzsmn586aw3lxmshhnxrc7fv283q7varbq6h61sm",
         "type": "tarball",
-        "url": "https://static.rust-lang.org/dist/2026-07-16/rust-std-1.97.1-thumbv7em-none-eabihf.tar.gz",
+        "url": "https://static.rust-lang.org/dist/2026-10-15/rust-std-1.99.1-thumbv7em-none-eabihf.tar.gz",
         "url_template": "https://static.rust-lang.org/dist/<rustc-release-date>/rust-std-<rustc-version>-thumbv7em-none-eabihf.tar.gz"
     },
     "rust-std-wasm32": {
-        "rustc-release-date": "2026-07-16",
-        "rustc-version": "1.97.1",
-        "sha256": "14g2swg4g7nqg0cr3bc3pyhxyb3mxccdyg7il628k5xgcr13jrg5",
+        "rustc-release-date": "2026-10-15",
+        "rustc-version": "1.99.1",
+        "sha256": "1xhxda1iicjh6p5kfs879xd4y557km84lk07ifz96kr8jhvsnk75",
         "type": "tarball",
-        "url": "https://static.rust-lang.org/dist/2026-07-16/rust-std-1.97.1-wasm32-unknown-unknown.tar.gz",
+        "url": "https://static.rust-lang.org/dist/2026-10-15/rust-std-1.99.1-wasm32-unknown-unknown.tar.gz",
         "url_template": "https://static.rust-lang.org/dist/<rustc-release-date>/rust-std-<rustc-version>-wasm32-unknown-unknown.tar.gz"
     },
     "rust-toolchain-aarch64-apple-darwin": {
         "platform": "aarch64-apple-darwin",
-        "rustc-release-date": "2026-07-16",
-        "rustc-version": "1.97.1",
-        "sha256": "08hn9dfghwa328d6h0b3ajh97lasjjyw1n1r8kcf475xi4lzdy5c",
+        "rustc-release-date": "2026-10-15",
+        "rustc-version": "1.99.1",
+        "sha256": "1d82589w92q6l6lhgp3jphyrz5xwgb10wji7qmvcyr8mjinnmdqn",
         "type": "file",
-        "url": "https://static.rust-lang.org/dist/2026-07-16/rust-1.97.1-aarch64-apple-darwin.pkg",
+        "url": "https://static.rust-lang.org/dist/2026-10-15/rust-1.99.1-aarch64-apple-darwin.pkg",
         "url_template": "https://static.rust-lang.org/dist/<rustc-release-date>/rust-<rustc-version>-<platform>.pkg"
-    },
-    "rust-toolchain-x86_64-apple-darwin": {
-        "rustc-release-date": "2026-07-16",
-        "rustc-version": "1.97.1",
-        "sha256": "112nbkbh2xgw8418h3zi415j4s3vvq47as7x0d63wf9qy306rpq1",
-        "type": "file",
-        "url": "https://static.rust-lang.org/dist/2026-07-16/rust-1.97.1-x86_64-apple-darwin.pkg",
-        "url_template": "https://static.rust-lang.org/dist/<rustc-release-date>/rust-<rustc-version>-x86_64-apple-darwin.pkg"
     },
     "rustfmt-aarch64-apple-darwin": {
         "rustc-release-date": "2026-07-16",
@@ -129,13 +121,5 @@
         "type": "tarball",
         "url": "https://static.rust-lang.org/dist/2026-07-16/rustfmt-1.97.1-aarch64-apple-darwin.tar.gz",
         "url_template": "https://static.rust-lang.org/dist/<rustc-release-date>/rustfmt-<rustc-version>-aarch64-apple-darwin.tar.gz"
-    },
-    "rustfmt-x86_64-apple-darwin": {
-        "rustc-release-date": "2026-07-16",
-        "rustc-version": "1.97.1",
-        "sha256": "1117qzbjhizybaj8hcmdcj6792br4p3045klpis2vc65wrsn3gj9",
-        "type": "tarball",
-        "url": "https://static.rust-lang.org/dist/2026-07-16/rustfmt-1.97.1-x86_64-apple-darwin.tar.gz",
-        "url_template": "https://static.rust-lang.org/dist/<rustc-release-date>/rustfmt-<rustc-version>-x86_64-apple-darwin.tar.gz"
     }
 }
